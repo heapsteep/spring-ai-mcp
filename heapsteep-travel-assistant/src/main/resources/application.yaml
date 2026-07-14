@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: heapsteep-travel-assistant
+
+  ai:
+    openai:
+      api-key: ${GROQ_API_KEY}
+      base-url: https://api.groq.com/openai
+      chat:
+        options:
+          model: openai/gpt-oss-120b
+          temperature: 0.2
+
+    mcp:
+      client:
+        enabled: true
+        streamable-http:
+          connections:
+            flight:
+              url: http://localhost:8091
+            hotel:
+              url: http://localhost:8092
+            cab:
+              url: http://localhost:8093
+
+logging:
+  level:
+    io:
+      modelcontextprotocol: DEBUG

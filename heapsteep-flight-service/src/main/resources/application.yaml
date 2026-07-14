@@ -1,0 +1,21 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: heapsteep-flight-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/flight_db
+    username: postgres
+    password: postgres
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+  ai:
+    mcp:
+      server:
+        enabled: true
+        protocol: STATELESS

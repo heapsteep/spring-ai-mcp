@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/heapsteep-cab-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/heapsteep-cab-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/heapsteep-flight-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/heapsteep-flight-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/heapsteep-hotel-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/heapsteep-hotel-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/heapsteep-travel-assistant.main.iml" filepath="$PROJECT_DIR$/.idea/modules/heapsteep-travel-assistant.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/spring-ai-mcp.iml" filepath="$PROJECT_DIR$/.idea/spring-ai-mcp.iml" />
+    </modules>
+  </component>
+</project>
